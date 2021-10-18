@@ -6,7 +6,7 @@
 
 When I was sixteen years old I watched for the first time a stream about making video games. I was completely entranced and I could not take my eyes off it for the next four hours. It was fascinating to observe  the work of the game developer and all the steps he took to create a game. Instantly I dreamt about making one by myself. At first I started with watching videos, learning from the Internet courses, and reading articles. After some time I realized that I loved it and decided to  study game design at university to broaden my skills, knowledge and horizons.
 
-## CO452 Lesson : {Fri 13:00 Derek}
+## CO452 Lesson : {Tue 9:00 Nick Day}
 1. [App21-01-Enrollments]()   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
