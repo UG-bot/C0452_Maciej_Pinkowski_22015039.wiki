@@ -81,6 +81,8 @@ The text file should be stored in the repository, and a link to that file added 
 
 [Link to the Terminal Window Tests Stage 1](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/test01App2_transcript)     
 [Link to the Terminal Window Tests Stage 2](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/test02App2_transcript)
+[Link to the Terminal Window Tests Stage with 200 point 5th module](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/added.5th.module.and.set.it's%2Cmark.to.200)
+[Link to the Terminal Window Tests Stage when all 4 modules are below 40](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/what.if.all.modules.are.bellow.40)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
