@@ -95,7 +95,11 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 
 1.there is no user interface yet
+
 2.program should be used with 4 modules if not the final mark will be wrong (it will add all the scores and divide by 4).
+
 3.final mark is represented by litter (A - F). Program won't show the exact number.
+
 4.program allows to create the prefab of a student, course and 4 modules (it is Maciej Pinkowski 22015039, gameDev)
+
 5.if we will award more then the 100 points for the module and the combined points of 4 module will be over 400 then the final score will say "not submitted"
