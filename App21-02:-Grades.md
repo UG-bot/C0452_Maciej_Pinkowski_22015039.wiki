@@ -79,10 +79,12 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/test01App2_transcript)     
+[Link to the Terminal Window Tests Stage 1](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/test01App2_transcript)
+     
 [Link to the Terminal Window Tests Stage 2](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/test02App2_transcript)
 
 [Link to the Terminal Window Tests Stage with 200 point 5th module](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/added.5th.module.and.set.it's%2Cmark.to.200)
+
 [Link to the Terminal Window Tests Stage when all 4 modules are below 40](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/what.if.all.modules.are.bellow.40)
 
 ## Real Marking System
@@ -92,8 +94,8 @@ The text file should be stored in the repository, and a link to that file added 
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1.there is no user interface yet
+2.program should be used with 4 modules if not the final mark will be wrong (it will add all the scores and divide by 4).
+3.final mark is represented by litter (A - F). Program won't show the exact number.
+4.program allows to create the prefab of a student, course and 4 modules (it is Maciej Pinkowski 22015039, gameDev)
+5.if we will award more then the 100 points for the module and the combined points of 4 module will be over 400 then the final score will say "not submitted"
