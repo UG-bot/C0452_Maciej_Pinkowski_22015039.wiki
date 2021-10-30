@@ -42,7 +42,6 @@ Marks are always whole numbers and they can be converted into grades using the f
 2. Print out an enrolment list for a course.
 
 ## Design
-*To be replaced by the student*
 
 ![Class Diagram](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app212-grades/tests/test02App2.png)
 
@@ -89,7 +88,6 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
 1. Feature/Improvement/Limitation
 2. Feature/Improvement/Limitation
