@@ -64,18 +64,16 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app213-products/tests/test01App3_transcript)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app213-products/tests/test02App3_transcript)        
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. no interface
+2. can't remove objects by id
+3. can't restock products with low stock
+4. products with low stock are those who are less or equal to 50
+5. when we print out the stocklist it is always called "Pinkowski's Stock List"
