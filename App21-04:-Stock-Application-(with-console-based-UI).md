@@ -95,7 +95,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
+[Tests 1 to 6.txt](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app214-stock/test01App4_transcipt)   
 [Tests 7 to 11.txt]()   
 
 ## Evaluation (10  Marks)
