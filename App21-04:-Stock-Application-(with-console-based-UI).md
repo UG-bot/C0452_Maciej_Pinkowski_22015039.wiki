@@ -13,7 +13,7 @@ This application uses the **StockDemo**, **ProductList** and **Product** classes
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/classes.jpg)
+![Class Diagram](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/blob/master/app214-stock/class%20diagram21.04.png)
 
 ## Requirements
 ### "Running" a Java Program 
