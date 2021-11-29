@@ -10,6 +10,6 @@ When I was sixteen years old I watched for the first time a stream about making 
 1. [App21-01-Enrollments](https://github.com/UG-bot/maciej/wiki/App21-01-Student-Enrolments)   
 2. [App21-02-Grades](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/wiki/App21-02:-Grades)   
 3. [App21-03-Products](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/wiki/App21-03:-Product-Stock-Control)
-4. [App21-04-Stock]()
+4. [App21-04-Stock](https://github.com/UG-bot/C0452_Maciej_Pinkowski_22015039/wiki/App21-04:-Stock-Application-(with-console-based-UI))
 5. [App21-05-Songs]()
 5. [App21-06-Zuul]()
