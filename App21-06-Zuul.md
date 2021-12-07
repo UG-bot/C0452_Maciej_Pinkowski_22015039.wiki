@@ -12,7 +12,7 @@ Lose condition
 
 you will lose the game if you fail to solve any puzzle 3 times in a row
 or
-your time will run out (there is a way to increase it by finding interesting items and giving them to the ghost)*     
+your time will run out of time(there is a way to increase it by finding interesting items and giving them to the ghost)*     
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
