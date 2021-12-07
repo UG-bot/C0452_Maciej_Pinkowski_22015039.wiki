@@ -2,7 +2,15 @@
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*     
+*You are locked inside an old haunted mansion. You were trapped here be the evil ghost(name is work in progress(he did it out of boredom)), for his entertainment. He enjoys looking at someone who has difficult task to do, so he traps people in the mansion and he presents them puzzles that they need to over come to leave.
+
+Win  condition
+Your objective is to solve puzzles left by the ghost and escape the mansion using the front doors 
+
+Lose condition
+you will lose the game if you fail to solve any puzzle 3 times in a row
+or
+your time will run out (there is a way to increase it by finding interesting items and giving them to the ghost)*     
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
